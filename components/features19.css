@@ -1,0 +1,127 @@
+.features19-thq-layout349-elm {
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.features19-thq-max-width-elm {
+  gap: 80px;
+  display: flex;
+  align-items: center;
+}
+ 
+.features19-thq-image-container-elm {
+  flex: 1;
+  display: flex;
+  position: relative;
+  align-items: center;
+}
+ 
+.features19-thq-placeholder-image-elm {
+  backdrop-filter: blur(5px);
+}
+ 
+.features19-thq-content-elm1 {
+  gap: 24px;
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.features19-thq-section-title-elm {
+  gap: 24px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.features19-thq-content-elm2 {
+  gap: 24px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.features19-thq-actions-elm {
+  gap: var(--dl-layout-space-unit);
+  display: flex;
+}
+ 
+.features19-thq-button-elm1 {
+  padding-top: var(--dl-layout-space-halfunit);
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-bottom: var(--dl-layout-space-halfunit);
+}
+ 
+.features19-thq-button-elm2 {
+  padding-top: var(--dl-layout-space-halfunit);
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-bottom: var(--dl-layout-space-halfunit);
+}
+ 
+.features19-fragment1 {
+  display: contents;
+}
+ 
+.features19-text1 {
+  display: inline-block;
+}
+ 
+.features19-fragment2 {
+  display: contents;
+}
+ 
+.features19-text2 {
+  display: inline-block;
+}
+ 
+.features19-fragment3 {
+  display: contents;
+}
+ 
+.features19-text3 {
+  display: inline-block;
+}
+ 
+.features19-fragment4 {
+  display: contents;
+}
+ 
+.features19-text4 {
+  display: inline-block;
+}
+ 
+.features19-fragment5 {
+  display: contents;
+}
+ 
+.features19-text5 {
+  display: inline-block;
+}
+ 
+@media(max-width: 991px) {
+  .features19-thq-max-width-elm {
+    gap: 32px;
+    flex-direction: column;
+  }
+}
+ 
+@media(max-width: 479px) {
+  .features19-thq-actions-elm {
+    width: 100%;
+    flex-direction: column;
+  }
+  .features19-thq-button-elm1 {
+    width: 100%;
+  }
+  .features19-thq-button-elm2 {
+    width: 100%;
+  }
+}
